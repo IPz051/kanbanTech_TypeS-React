@@ -1,0 +1,39 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Configurar Ambiente",
+      "description": "Instalar Node.js, VS Code e extensões necessárias",
+      "status": "in-progress",
+      "priority": "high"
+    },
+    {
+      "id": "2",
+      "title": "Criar Projeto React",
+      "description": "Inicializar projeto com Vite e TypeScript",
+      "status": "todo",
+      "priority": "high"
+    },
+    {
+      "id": "3",
+      "title": "Estilizar com Radix UI",
+      "description": "Configurar tema e componentes básicos",
+      "status": "in-progress",
+      "priority": "medium"
+    },
+    {
+      "id": "4",
+      "title": "Implementar Contexto",
+      "description": "Criar TasksContext para gerenciamento de estado",
+      "status": "done",
+      "priority": "high"
+    },
+    {
+      "id": "5",
+      "title": "Testar Funcionalidades",
+      "description": "Verificar criação, edição e exclusão de tarefas",
+      "status": "todo",
+      "priority": "low"
+    }
+  ]
+}
